@@ -1,0 +1,19 @@
+{
+  "name": "PostureMate - Smart Spine Monitor",
+  "short_name": "PostureMate",
+  "description": "Real-time wireless ergonomic posture tracker and cloud analytics dashboard",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#0b1120",
+  "theme_color": "#0b1120",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "https://cdn-icons-png.flaticon.com/512/3048/3048122.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
